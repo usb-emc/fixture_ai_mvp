@@ -1,0 +1,25 @@
+=== Fixture AI Designer MVP: demo ===
+Loaded trained model: fixture_mlp.joblib
+Model evaluation (unseen geometry holdout):
+  n_geometries: 1000
+  n_rows: 48000
+  test_s11_magnitude_mae: 0.004984384545428812
+  test_s21_magnitude_mae: 0.004126538779039259
+  test_complex_component_rmse: 0.007477362282974209
+  training_time_seconds: 8.335
+
+Demo fixture: {'width_mm': 0.8, 'length_mm': 30.0, 'height_mm': 0.8, 'er': 4.2, 'copper_um': 35.0, 'tan_delta': 0.015}
+Candidate width ranking:
+ rank  width_mm  avg_s11_db  worst_s11_db  avg_s21_db  avg_s11_magnitude
+    1    1.3500    -33.5833      -19.3722     -0.0747             0.0332
+    2    1.2000    -31.3635      -15.2069     -0.0829             0.0531
+    3    1.0500    -31.1386      -12.5992     -0.1108             0.0740
+    4    0.9000    -27.8858      -10.5599     -0.1541             0.0988
+    5    0.7500    -25.1230       -8.5694     -0.2161             0.1262
+    6    0.6000    -22.7534       -6.7079     -0.2935             0.1564
+    7    0.4500    -21.1064       -5.1345     -0.4138             0.1899
+
+Saved prediction: /mnt/data/fixture_ai_mvp/evidence/demo_prediction.csv
+Saved plot: /mnt/data/fixture_ai_mvp/evidence/demo_sparameters.png
+Saved candidate comparison: /mnt/data/fixture_ai_mvp/evidence/candidate_comparison.csv
+NOTE: all model targets are synthetic analytical labels, not measured results.

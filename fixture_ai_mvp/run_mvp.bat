@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+python fixture_mvp.py
+pause

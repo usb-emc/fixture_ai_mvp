@@ -1,0 +1,15 @@
+{
+  "fixture_parameters": {
+    "width_mm": 0.93,
+    "length_mm": 42.0,
+    "height_mm": 0.62,
+    "er": 3.7,
+    "copper_um": 35.0,
+    "tan_delta": 0.012
+  },
+  "frequency_points": 181,
+  "s11_magnitude_mae_vs_synthetic_reference": 0.0027704401174505422,
+  "s21_magnitude_mae_vs_synthetic_reference": 0.002795146369276152,
+  "max_predicted_power_sum": 1.0000000000000007,
+  "note": "Holdout geometry comparison against the same simplified analytical generator used to create synthetic labels. Not HFSS or VNA validation."
+}

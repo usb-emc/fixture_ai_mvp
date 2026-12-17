@@ -1,0 +1,18 @@
+{
+  "model": "StandardScaler + MLPRegressor(96, 64) with electrical-phase features",
+  "data_source": "synthetic labels from simplified microstrip transmission-line ABCD model",
+  "n_geometries": 1000,
+  "n_frequency_points_per_geometry": 48,
+  "n_rows": 48000,
+  "train_rows": 38400,
+  "test_rows": 9600,
+  "split_method": "GroupShuffleSplit by geometry_id (unseen geometries in test set)",
+  "test_s11_magnitude_mae": 0.004984384545428812,
+  "test_s21_magnitude_mae": 0.004126538779039259,
+  "test_complex_component_rmse": 0.007477362282974209,
+  "training_time_seconds": 8.335,
+  "iterations": 78,
+  "convergence_warnings": [],
+  "passivity_postprocessing": "predicted S11/S21 jointly scaled only when |S11|^2 + |S21|^2 > 1",
+  "scope_note": "Synthetic-data software demonstration only; not validated against HFSS or VNA measurements."
+}
